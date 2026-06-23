@@ -1,0 +1,569 @@
+/* ===========================================================
+   KODNEST TIMES — Newspaper Poster Replica
+   Exact layout/style match of the source poster design
+=========================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500;1,600&family=Source+Serif+Pro:ital,wght@0,400;0,600;1,400&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --cream-bg: #f4ede1;
+  --cream-bg-2: #f1ebe0;
+  --ink: #1a1a18;
+  --ink-soft: #2c2c2a;
+  --body-text: #3a3a37;
+  --navy: #1c3a52;
+  --navy-dark: #16293a;
+  --maroon: #7a1d16;
+  --hairline: #1a1a18;
+  --dotted-line: #b9ad97;
+  --border-thin: #2a2a28;
+}
+
+body {
+  background: #cfc8b8;
+  font-family: 'Source Serif Pro', Georgia, serif;
+  color: var(--body-text);
+  display: flex;
+  justify-content: center;
+  padding: 24px 10px;
+}
+
+.newspaper {
+  width: 100%;
+  max-width: 760px;
+  background-color: var(--cream-bg);
+  background-image:
+    repeating-linear-gradient(0deg, rgba(0,0,0,0.012) 0px, rgba(0,0,0,0.012) 1px, transparent 1px, transparent 2px);
+  border: 1px solid #d8d0bd;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.18);
+  padding: 26px 30px 0 30px;
+  position: relative;
+}
+
+/* ============ TOP META BAR ============ */
+.top-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: 'Source Serif Pro', Georgia, serif;
+  font-size: 11.5px;
+  letter-spacing: 0.5px;
+  font-weight: 600;
+  color: var(--ink);
+  padding-bottom: 10px;
+  border-bottom: 2.5px solid var(--hairline);
+  text-transform: uppercase;
+}
+
+.top-meta .tagline {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11.5px;
+}
+
+.dash {
+  font-style: normal;
+}
+
+/* ============ MASTHEAD ============ */
+.masthead {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-weight: 900;
+  font-size: 9.4vw;
+  text-align: center;
+  letter-spacing: 1px;
+  color: var(--ink);
+  line-height: 1;
+  padding: 14px 0 6px 0;
+  white-space: nowrap;
+}
+
+@media (min-width: 808px) {
+  .masthead {
+    font-size: 76px;
+  }
+}
+
+.sub-tagline {
+  text-align: center;
+  font-size: 12.5px;
+  letter-spacing: 2px;
+  font-weight: 600;
+  color: var(--ink-soft);
+  text-transform: uppercase;
+  padding-bottom: 12px;
+  font-family: 'Source Serif Pro', Georgia, serif;
+}
+
+/* ============ NAV BAR ============ */
+.nav-bar {
+  display: flex;
+  justify-content: space-between;
+  border-top: 2.5px solid var(--hairline);
+  border-bottom: 2.5px solid var(--hairline);
+  padding: 9px 0;
+  margin-bottom: 18px;
+}
+
+.nav-bar a {
+  text-decoration: none;
+  color: var(--ink);
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  font-family: 'Source Serif Pro', Georgia, serif;
+}
+
+/* ============ MAIN GRID ============ */
+.main-grid {
+  display: grid;
+  grid-template-columns: 1fr 184px;
+  gap: 22px;
+  align-items: start;
+}
+
+/* ---------- HEADLINE ---------- */
+.headline {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-weight: 700;
+  font-size: 30px;
+  line-height: 1.18;
+  color: var(--ink);
+  margin-bottom: 10px;
+}
+
+.edition-line {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.edition-line .rule {
+  flex: 1;
+  height: 1px;
+  background: var(--ink);
+}
+
+.edition-text {
+  font-style: italic;
+  font-size: 14px;
+  font-weight: 500;
+  white-space: nowrap;
+  color: var(--ink-soft);
+}
+
+/* ---------- HERO IMAGE ---------- */
+.hero-image {
+  width: 100%;
+  height: 230px;
+  overflow: hidden;
+  margin-bottom: 18px;
+  background: #d8d2c4;
+}
+
+.hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* ---------- TWO COLUMN BODY TEXT ---------- */
+.two-col-text {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 26px;
+}
+
+.sub-col h3 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 15.5px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  color: var(--ink);
+  text-transform: uppercase;
+  margin-bottom: 8px;
+  margin-top: 18px;
+}
+
+.sub-col h3:first-child {
+  margin-top: 0;
+}
+
+.sub-col p {
+  font-size: 12.3px;
+  line-height: 1.55;
+  color: var(--body-text);
+  margin-bottom: 6px;
+}
+
+.inline-image {
+  width: 100%;
+  height: 140px;
+  margin: 12px 0;
+  overflow: hidden;
+  background: #d8d2c4;
+  position: relative;
+}
+
+.inline-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.placement-image {
+  position: relative;
+}
+
+.placement-banner {
+  position: absolute;
+  bottom: 8px;
+  left: 8px;
+  background: rgba(255,255,255,0.95);
+  padding: 5px 10px;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #1a1a18;
+  font-family: 'Source Serif Pro', Georgia, serif;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.2);
+}
+
+.brand-blue {
+  color: #2563b3;
+}
+
+/* ============ SIDEBAR ============ */
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.sidebar-box {
+  border: 1.5px solid var(--border-thin);
+  padding: 12px 12px 14px 12px;
+}
+
+.box-heading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 13.5px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: var(--ink);
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.box-heading .rule.short {
+  width: 18px;
+  height: 1px;
+  background: var(--ink);
+  flex: none;
+}
+
+/* ---------- QUICK FACTS ---------- */
+.quick-facts-image {
+  width: 100%;
+  height: 100px;
+  overflow: hidden;
+  margin-bottom: 12px;
+  background: #d8d2c4;
+}
+
+.quick-facts-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.fact-list {
+  list-style: none;
+}
+
+.fact-list li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 0;
+  border-bottom: 1px dotted var(--dotted-line);
+}
+
+.fact-list li:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.icon-circle {
+  width: 32px;
+  height: 32px;
+  min-width: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon-circle svg {
+  width: 17px;
+  height: 17px;
+}
+
+.icon-circle.navy {
+  background: var(--navy);
+}
+
+.icon-circle.maroon {
+  background: var(--maroon);
+}
+
+.fact-text {
+  font-size: 11.3px;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--ink-soft);
+}
+
+/* ---------- STUDENT VOICE ---------- */
+.quote-block {
+  position: relative;
+  margin-bottom: 12px;
+}
+
+.quote-mark {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 32px;
+  color: var(--ink);
+  line-height: 0;
+  font-weight: 700;
+}
+
+.quote-mark.open {
+  float: left;
+  margin-right: 4px;
+  margin-top: 8px;
+}
+
+.quote-mark.close {
+  font-size: 28px;
+}
+
+.quote-text {
+  font-style: italic;
+  font-size: 12px;
+  line-height: 1.55;
+  color: var(--ink-soft);
+  font-weight: 500;
+}
+
+.student-credit {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.student-name {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 2px;
+}
+
+.student-role {
+  font-size: 10.5px;
+  color: var(--body-text);
+}
+
+.student-photo {
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  overflow: hidden;
+  flex: none;
+  background: #d8d2c4;
+}
+
+.student-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* ============ BOTTOM BANNER ============ */
+.bottom-banner {
+  display: grid;
+  grid-template-columns: 1fr 230px;
+  margin-top: 22px;
+  border-top: 2.5px solid var(--hairline);
+}
+
+.learning-approach {
+  padding: 14px 14px 14px 0;
+  border-right: 1px solid #c9c0aa;
+}
+
+.approach-heading {
+  text-align: center;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  color: var(--ink);
+  text-transform: uppercase;
+  margin-bottom: 12px;
+  font-family: 'Source Serif Pro', Georgia, serif;
+}
+
+.approach-icons {
+  display: flex;
+  justify-content: space-between;
+}
+
+.approach-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  flex: 1;
+  text-align: center;
+}
+
+.approach-item svg {
+  width: 26px;
+  height: 26px;
+}
+
+.approach-item span {
+  font-size: 9.6px;
+  font-weight: 600;
+  color: var(--ink-soft);
+  line-height: 1.3;
+}
+
+.join-family {
+  background: var(--navy-dark);
+  color: #f4ede1;
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+}
+
+.join-family h4 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 14.5px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  margin-bottom: 8px;
+  color: #ffffff;
+}
+
+.join-family p {
+  font-size: 11px;
+  line-height: 1.5;
+  color: #d8d8d4;
+  margin-bottom: 10px;
+  max-width: 140px;
+}
+
+.qr-code {
+  position: absolute;
+  right: 16px;
+  bottom: 14px;
+  width: 52px;
+  height: 52px;
+  background: white;
+  padding: 3px;
+}
+
+.qr-code svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* ============ FOOTER ============ */
+.footer {
+  text-align: center;
+  font-size: 10.5px;
+  color: var(--ink-soft);
+  letter-spacing: 0.5px;
+  padding: 12px 0 16px 0;
+}
+
+/* ============ RESPONSIVE ============ */
+@media (max-width: 640px) {
+  .newspaper {
+    padding: 18px 16px 0 16px;
+  }
+
+  .top-meta {
+    flex-wrap: wrap;
+    gap: 4px;
+    font-size: 9.5px;
+  }
+
+  .nav-bar {
+    flex-wrap: wrap;
+    gap: 8px 14px;
+    justify-content: flex-start;
+  }
+
+  .main-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .headline {
+    font-size: 22px;
+  }
+
+  .two-col-text {
+    grid-template-columns: 1fr;
+  }
+
+  .bottom-banner {
+    grid-template-columns: 1fr;
+  }
+
+  .learning-approach {
+    border-right: none;
+    border-bottom: 1px solid #c9c0aa;
+    padding: 14px 0;
+  }
+
+  .approach-icons {
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+
+  .approach-item {
+    flex: 0 0 30%;
+  }
+
+  .join-family {
+    padding: 16px;
+  }
+
+  .qr-code {
+    position: static;
+    margin-top: 10px;
+  }
+}
